@@ -6,20 +6,8 @@
 
 ---
 
-> [!NOTE]  
-> Designed as a learning tool and a foundation for future expansion.
-
-## Table of Contents
-- [Overview](#overview)
-- [Project Structure](#project-structure)
-- [Requirements](#requirements)
-- [Installation](#installation)
-- [Usage Example](#usage-example)
-- [Compiling and Running](#compiling-and-running)
-- [Developer](#developer)
-- [License](#license)
-
 ## Overview
+
 **Integer Set ADT** is a C library that implements a **custom Abstract Data Type (ADT) for integer sets**, with a strong emphasis on **encapsulation**, **explicit memory management**, and **clean API design**.
 
 It provides core set operations such as creation, insertion, removal, and membership queries, offering a minimal and predictable interface for working with integer collections.
@@ -27,6 +15,23 @@ It provides core set operations such as creation, insertion, removal, and member
 The project is designed to reinforce **low-level data structure modeling** and key software engineering practices in C, including clear separation between interface and implementation, well-defined contracts, and disciplined resource management.
 
 The result is a **lightweight, modular, and reusable ADT**, suitable for learning purposes and as a foundation for future extensions.
+
+> [!NOTE]  
+> Designed as a learning tool and a foundation for future expansion.
+
+---
+
+## Table of Contents
+
+- [Project Structure](#project-structure)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Usage Example](#usage-example)
+- [Compiling and Running](#compiling-and-running)
+- [Author](#author)
+- [License](#license)
+
+---
 
 ## Project Structure
 
@@ -42,10 +47,14 @@ adt-set-of-integers/
 └── README.md
 ```
 
+---
+
 ## Requirements
 
 - **CMake** (version 3.25 or higher recommended)
 - **C compiler** (GCC, Clang or MSVC)
+
+---
 
 ## Installation
 
@@ -75,6 +84,8 @@ cmake --version
 ```bash
 cmake --version
 ```
+
+---
 
 ## Usage Example
 
@@ -116,6 +127,8 @@ int main(void) {
 > [!NOTE]  
 > A complete example is available at: **src/test.c**
 
+---
+
 ## Compiling and Running
 
 1. Create a `build` folder at the root of the project and navigate into it.
@@ -148,13 +161,19 @@ cmake --build .
 set_integers.exe # Windows
 ```
 
-> [!NOTE]
+> [!NOTE]  
 > **cmake --build .** performs incremental builds — only files that changed  
 > are recompiled.
 
-## Developer
+---
+
+## Author
+
 **Alexandre Vieira**  
 GitHub: [@avieira-dev](https://github.com/avieira-dev)
 
+---
+
 ## License
+
 Distributed under the license [MIT License](LICENSE). See the **LICENSE** file for more details.
