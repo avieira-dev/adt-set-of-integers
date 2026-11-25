@@ -176,4 +176,4 @@ GitHub: [@avieira-dev](https://github.com/avieira-dev)
 
 ## License
 
-Distributed under the license [MIT License](LICENSE). See the **LICENSE** file for more details.
+Distributed under the `MIT License`. See the [LICENSE](LICENSE) file for details.
