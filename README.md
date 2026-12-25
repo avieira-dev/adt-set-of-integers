@@ -1,8 +1,24 @@
 <div align="center">
     <h1>Integer Set ADT (C)</h1>
     <p>A minimal and modular integer set ADT in C, focused on clean API design and explicit memory management.<p/>
-    <img src="https://img.shields.io/badge/status-active-1f6feb"/> <img src="https://img.shields.io/badge/language-C-A8B9CC"/> <img src="https://img.shields.io/badge/build-CMake-8a63d2"/> <img src="https://img.shields.io/badge/license-MIT-6e7781"/>
+    <img src="https://img.shields.io/badge/status-active-1f6feb"/>
+    <img src="https://img.shields.io/badge/language-C-A8B9CC"/>
+    <img src="https://img.shields.io/badge/build-CMake-8a63d2"/>
+    <img src="https://img.shields.io/badge/license-MIT-6e7781"/>
 </div>
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Project Structure](#project-structure)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Usage Example](#usage-example)
+- [Compiling and Running](#compiling-and-running)
+- [Author](#author)
+- [License](#license)
 
 ---
 
@@ -16,20 +32,8 @@ The project is designed to reinforce **low-level data structure modeling** and k
 
 The result is a **lightweight, modular, and reusable ADT**, suitable for learning purposes and as a foundation for future extensions.
 
-> [!NOTE]  
+> [!NOTE]
 > Designed as a learning tool and a foundation for future expansion.
-
----
-
-## Table of Contents
-
-- [Project Structure](#project-structure)
-- [Requirements](#requirements)
-- [Installation](#installation)
-- [Usage Example](#usage-example)
-- [Compiling and Running](#compiling-and-running)
-- [Author](#author)
-- [License](#license)
 
 ---
 
@@ -124,7 +128,7 @@ int main(void) {
 }
 ```
 
-> [!NOTE]  
+> [!NOTE]
 > A complete example is available at: **src/test.c**
 
 ---
@@ -150,7 +154,7 @@ cmake ..
 cmake --build .
 ```
 
-> [!NOTE]  
+> [!NOTE]
 > On Linux/Mac, you can alternatively run **make** if CMake  
 > generated a Makefile.
 
@@ -161,7 +165,7 @@ cmake --build .
 set_integers.exe # Windows
 ```
 
-> [!NOTE]  
+> [!NOTE]
 > **cmake --build .** performs incremental builds — only files that changed  
 > are recompiled.
 
